@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @media only screen and (min-width:600) and (max-width:700px) {
+            body{
+                background-color: rgb(84, 62, 180);
+            }
+            p{
+                font-size: 5vw;
+            }
+            .b{
+                border: 3px solid pink;
+                height: 300px;
+                background-image: radial-gradient(rgb(119, 8, 8), rgb(39, 84, 62), rgb(154, 34, 205));
+            } 
+        }
+        @media only screen and (max-width:500px) {
+            body{
+                background-color: green;
+            }
+            p{
+                font-size: 4vw;
+            }
+            .a{
+               /* border-radius: 50%;*/
+                border: 2px solid rgb(9, 25, 102);
+                height: 300px;
+                background-image: linear-gradient(rgb(120, 85, 85), blue, green);
+            }
+        }
+        
+    </style>
+</head>
+<body>
+    <p>hello 6his is g5</p>
+    <div class="a">box 1</div>
+    <div class="b">box 2</div>
+    <picture>
+    <source srcset="download.jpg" media="(max-width: 500px)">
+    <source srcset="images.jpg" media="(max-width: 700px)">
+    <img src="download.jpg" alt="car">
+    </picture>
+</body>
+</html>
